@@ -7,8 +7,6 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0f5cc0?style=flat-square" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/nyelv-magyar%20%7C%20angol-0f5cc0?style=flat-square" alt="Nyelv: magyar, angol">
   <img src="https://img.shields.io/badge/felh%C5%91ment%C3%A9s-bejelentkez%C3%A9ssel-0f5cc0?style=flat-square" alt="Felhőmentés bejelentkezéssel">
-  <img src="https://img.shields.io/badge/internet%20n%C3%A9lk%C3%BCl-is%20m%C5%B1k%C3%B6dik-0f5cc0?style=flat-square" alt="Internet nélkül is működik">
-  <img src="https://img.shields.io/badge/friss%C3%ADt%C3%A9s-automatikus-0f5cc0?style=flat-square" alt="Automatikus frissítés">
 </p>
 
 <p align="center">
